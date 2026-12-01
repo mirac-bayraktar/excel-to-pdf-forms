@@ -78,4 +78,4 @@ All sample data (company, people, addresses, equipment) is fictional.
 
 ---
 
-Need this connected to your inbox and accounting software? **[Upwork profile](https://www.upwork.com/freelancers/miracautomation)**
+Need this for your own forms, or connected to Google Sheets or your CRM? I build custom versions: **[Upwork profile](https://www.upwork.com/freelancers/miracautomation)**
