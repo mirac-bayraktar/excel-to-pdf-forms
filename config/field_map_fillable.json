@@ -1,0 +1,202 @@
+{
+  "mode": "acroform",
+  "template": "templates/service_report_fillable.pdf",
+  "page_size": [
+    612.0,
+    792.0
+  ],
+  "header_row": 1,
+  "required": [
+    "Job ID",
+    "Date",
+    "Customer",
+    "Site Address"
+  ],
+  "unique_key": "Job ID",
+  "file_name": "{folio}_{Job ID}.pdf",
+  "font": "Helvetica",
+  "color": [
+    17,
+    24,
+    39
+  ],
+  "stamp": {
+    "enabled": true,
+    "center": [
+      554.0,
+      746.0
+    ],
+    "radius": 21,
+    "stroke": 1.5,
+    "color": [
+      217,
+      13,
+      13
+    ],
+    "font": "Helvetica",
+    "size": 13
+  },
+  "index_columns": [
+    "Job ID",
+    "Date",
+    "Customer",
+    "City",
+    "Technician",
+    "Work Type",
+    "Status"
+  ],
+  "fields": [
+    {
+      "pdf_field": "job_id",
+      "column": "Job ID",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "date",
+      "column": "Date",
+      "type": "date",
+      "size": 11,
+      "min_size": 7,
+      "format": "%b %d, %Y"
+    },
+    {
+      "pdf_field": "work_type",
+      "column": "Work Type",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "priority",
+      "column": "Priority",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "customer",
+      "column": "Customer",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "contact",
+      "column": "Contact",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "phone",
+      "column": "Phone",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "site_address",
+      "column": "Site Address",
+      "type": "text",
+      "size": 11,
+      "min_size": 6.5
+    },
+    {
+      "pdf_field": "city_state_zip",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "template": "{City}, {State} {ZIP}"
+    },
+    {
+      "pdf_field": "equipment",
+      "column": "Equipment",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "make_model",
+      "column": "Make Model",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "serial_no",
+      "column": "Serial No",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "work_description",
+      "column": "Work Description",
+      "type": "multiline",
+      "size": 10,
+      "min_size": 7,
+      "leading": 1.25
+    },
+    {
+      "pdf_field": "materials",
+      "column": "Materials",
+      "type": "multiline",
+      "size": 10,
+      "min_size": 7,
+      "leading": 1.25
+    },
+    {
+      "pdf_field": "technician",
+      "column": "Technician",
+      "type": "text",
+      "size": 11,
+      "min_size": 7
+    },
+    {
+      "pdf_field": "hours",
+      "column": "Hours",
+      "type": "number",
+      "size": 11,
+      "min_size": 7,
+      "format": "{:.1f}"
+    },
+    {
+      "pdf_field": "status_completed",
+      "type": "checkbox",
+      "column": "Status",
+      "checked_if": "Completed",
+      "on_value": "/Yes"
+    },
+    {
+      "pdf_field": "status_follow_up_required",
+      "type": "checkbox",
+      "column": "Status",
+      "checked_if": "Follow-up Required",
+      "on_value": "/Yes"
+    },
+    {
+      "pdf_field": "status_parts_on_order",
+      "type": "checkbox",
+      "column": "Status",
+      "checked_if": "Parts on Order",
+      "on_value": "/Yes"
+    },
+    {
+      "pdf_field": "tech_signature",
+      "column": "Technician",
+      "type": "signature",
+      "size": 13,
+      "min_size": 8
+    },
+    {
+      "pdf_field": "signoff_date",
+      "column": "Date",
+      "type": "date",
+      "size": 11,
+      "min_size": 7,
+      "format": "%m/%d/%Y"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "mode": "overlay",
+  "template": "templates/service_report_template.pdf",
+  "page_size": [
+    612.0,
+    792.0
+  ],
+  "header_row": 1,
+  "required": [
+    "Job ID",
+    "Date",
+    "Customer",
+    "Site Address"
+  ],
+  "unique_key": "Job ID",
+  "file_name": "{folio}_{Job ID}.pdf",
+  "font": "Helvetica",
+  "color": [
+    17,
+    24,
+    39
+  ],
+  "stamp": {
+    "enabled": true,
+    "center": [
+      554.0,
+      746.0
+    ],
+    "radius": 21,
+    "stroke": 1.5,
+    "color": [
+      217,
+      13,
+      13
+    ],
+    "font": "Helvetica",
+    "size": 13
+  },
+  "index_columns": [
+    "Job ID",
+    "Date",
+    "Customer",
+    "City",
+    "Technician",
+    "Work Type",
+    "Status"
+  ],
+  "fields": [
+    {
+      "column": "Job ID",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        41,
+        597.0,
+        143.8,
+        617.2
+      ]
+    },
+    {
+      "column": "Date",
+      "type": "date",
+      "size": 11,
+      "min_size": 7,
+      "format": "%b %d, %Y",
+      "box": [
+        161.8,
+        597.0,
+        264.6,
+        617.2
+      ]
+    },
+    {
+      "column": "Work Type",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        282.6,
+        597.0,
+        450.2,
+        617.2
+      ]
+    },
+    {
+      "column": "Priority",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        468.2,
+        597.0,
+        571.0,
+        617.2
+      ]
+    },
+    {
+      "column": "Customer",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        41,
+        533.0,
+        274.07,
+        553.2
+      ]
+    },
+    {
+      "column": "Contact",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        292.07,
+        533.0,
+        438.73,
+        553.2
+      ]
+    },
+    {
+      "column": "Phone",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        456.73,
+        533.0,
+        571.0,
+        553.2
+      ]
+    },
+    {
+      "column": "Site Address",
+      "type": "text",
+      "size": 11,
+      "min_size": 6.5,
+      "box": [
+        41,
+        487.0,
+        351.0,
+        507.2
+      ]
+    },
+    {
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "template": "{City}, {State} {ZIP}",
+      "box": [
+        369.0,
+        487.0,
+        571.0,
+        507.2
+      ]
+    },
+    {
+      "column": "Equipment",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        41,
+        423.0,
+        241.67,
+        443.2
+      ]
+    },
+    {
+      "column": "Make Model",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        259.67,
+        423.0,
+        427.93,
+        443.2
+      ]
+    },
+    {
+      "column": "Serial No",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        445.93,
+        423.0,
+        571.0,
+        443.2
+      ]
+    },
+    {
+      "column": "Work Description",
+      "type": "multiline",
+      "size": 10,
+      "min_size": 7,
+      "leading": 1.25,
+      "box": [
+        41,
+        277.0,
+        571.0,
+        377.2
+      ]
+    },
+    {
+      "column": "Materials",
+      "type": "multiline",
+      "size": 10,
+      "min_size": 7,
+      "leading": 1.25,
+      "box": [
+        41,
+        187.0,
+        571.0,
+        231.2
+      ]
+    },
+    {
+      "column": "Technician",
+      "type": "text",
+      "size": 11,
+      "min_size": 7,
+      "box": [
+        41,
+        123.0,
+        220.07,
+        143.2
+      ]
+    },
+    {
+      "column": "Hours",
+      "type": "number",
+      "size": 11,
+      "min_size": 7,
+      "format": "{:.1f}",
+      "box": [
+        238.07,
+        123.0,
+        298.33,
+        143.2
+      ]
+    },
+    {
+      "column": "Status",
+      "type": "checkbox",
+      "checked_if": "Completed",
+      "box": [
+        319.33,
+        128.0,
+        328.33,
+        137.0
+      ]
+    },
+    {
+      "column": "Status",
+      "type": "checkbox",
+      "checked_if": "Follow-up Required",
+      "box": [
+        392.43,
+        128.0,
+        401.43,
+        137.0
+      ]
+    },
+    {
+      "column": "Status",
+      "type": "checkbox",
+      "checked_if": "Parts on Order",
+      "box": [
+        498.12,
+        128.0,
+        507.12,
+        137.0
+      ]
+    },
+    {
+      "column": "Technician",
+      "type": "signature",
+      "size": 13,
+      "min_size": 8,
+      "box": [
+        41,
+        53.0,
+        230.87,
+        79.2
+      ]
+    },
+    {
+      "column": "Date",
+      "type": "date",
+      "size": 11,
+      "min_size": 7,
+      "format": "%m/%d/%Y",
+      "box": [
+        456.73,
+        53.0,
+        571.0,
+        79.2
+      ]
+    }
+  ]
+}
